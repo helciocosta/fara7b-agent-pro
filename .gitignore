@@ -1,0 +1,6 @@
+fara-env/
+fara-model/
+screenshots/
+__pycache__/
+*.pyc
+*.log
